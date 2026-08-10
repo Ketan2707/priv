@@ -1,1 +1,14 @@
 # priv
+
+
+
+
+
+
+
+
+
+wowwwwwwwwwww
+
+
+
